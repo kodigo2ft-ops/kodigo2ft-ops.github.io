@@ -1,0 +1,82 @@
+body {
+    background: url(https://i.pinimg.com/1200x/e1/14/17/e1141713872ccd66f0b74db4f9764792.jpg);
+    background-size: cover;
+    background-attachment: fixed;
+}
+.title {
+    text-align: center;
+    color: white;
+    font-family: 'zapf-chancery', cursive;
+    font-size: 1em;
+    margin-top:20px;
+    margin-left: 200px;
+    margin-right: 200px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    padding: 20px;
+    background-color: rgba(214, 182, 182, 0.5);
+    background-size: 50%;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease;
+}
+.texto {
+    text-align: center;
+    color: rgb(5, 9, 19);
+    font-family: 'zapf-chancery', cursive;
+    font-size: 1em;
+    margin-top:20px;
+    margin-left: 300px;
+    margin-right: 300px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    padding: 20px;
+    background:url(https://i.pinimg.com/736x/bb/00/97/bb00977e3c89f08f0a2cb543fa2b6993.jpg);
+    background-color: rgba(214, 182, 182, 0.5);
+    background-size: cover;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease;
+}
+.contenedor {
+  display: flex;       
+  align-items: flex-start; 
+  gap: 20px;          
+}
+
+.pagina {
+  flex: 1;             
+  background:url(https://i.pinimg.com/736x/4e/ca/84/4eca84d4da7df06c6032d65de315d38e.jpg);
+  margin-top: 20px;
+  background-size: cover;
+  border-radius: 10px;
+  padding: 20px;
+  border: 1px solid #ccc;
+}
+.fotodeftones {
+    width: 540px;
+    height: 405px;
+    margin-top: 50px;
+    margin-left: 6px;
+    transition: transform 0.3s ease;
+}
+.fotodewisp {
+    width: 540px;
+    height: 405px;
+    margin-top: 50px;
+    margin-left: 6px;
+    transition: transform 0.3s ease;
+}     
+.contenedor2 {
+  display: flex;       
+  align-items: flex-start; 
+  gap: 20px;          
+}
+
+.texto2 {
+  flex: 1;             
+  background:url(https://i.pinimg.com/736x/bb/00/97/bb00977e3c89f08f0a2cb543fa2b6993.jpg);
+  margin-top: 20px;
+  background-size: cover;
+  border-radius: 10px;
+  padding: 20px;
+  border: 1px solid #ccc;
+}
