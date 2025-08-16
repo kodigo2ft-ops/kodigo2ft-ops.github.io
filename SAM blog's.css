@@ -1,4 +1,6 @@
-body {
+@media screen and (max-width: 768px) {
+  /* estilos para móviles o tablets pequeños */
+}body {
     background: url(https://i.pinimg.com/1200x/e1/14/17/e1141713872ccd66f0b74db4f9764792.jpg);
     background-size: cover;
     background-attachment: fixed;
@@ -80,3 +82,4 @@ body {
   padding: 20px;
   border: 1px solid #ccc;
 }
+
